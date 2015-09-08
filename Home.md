@@ -1,0 +1,1 @@
+[Tutorial JMS ](https://blogs.oracle.com/soaproactive/entry/how_to_create_a_simple)
